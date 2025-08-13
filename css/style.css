@@ -1,0 +1,107 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+body{font-family: "Montserrat", sans-serif;}
+
+.header{height: 80px; padding: 0 50px; display: flex; justify-content: space-between; align-items: center; color:#3f51b5;}
+.logo{font-size: 26px; font-weight: 600;}
+.menu{display: flex; font-size: 20px; text-transform: uppercase;}
+.menu>li>a{display: block; padding: 5px 15px;}
+
+.main img{display: block; width: 100%;}
+
+.con1{width: 85%; margin: 0 auto; padding: 50px 0; border-bottom: 1px solid #ddd;}
+.con1top{display: flex; justify-content: space-between; margin-bottom: 50px;}
+.contitle{width: 300px; font-size: 32px; font-weight: 500; color: #3f51b5;}
+.con1top>p{max-width: 700px; line-height: 180%; padding-left: 30px; border-left: 2px solid #ddd; color:#333;}
+
+.con1_list{display: flex; justify-content: space-between;}
+.con1_list>li{width: 23%; text-align: center;}
+.con1_list>li img{height: 70px;}
+.con1_list>li p:nth-child(2){line-height: 40px; font-size: 18px; font-weight: 500; color:#3f51b5}
+.con1_list>li p:nth-child(3){color: #666;}
+
+.con2{padding: 50px 0;}
+.con2>.contitle{width: 85%; margin: 0 auto;}
+.con2_list{margin-top: 50px; display: flex; flex-wrap: wrap;}
+.con2_list>li{width: 25%; cursor: pointer; background-color: #3f51b5; position: relative;}
+.con2_list>li img{width: 100%; display: block; transition: all 0.5s;}
+.con2_list>li:hover img{opacity: 0.2;}
+
+.list_txt{position: absolute; left: 20px; top: -10px; color: #fff; opacity: 0; transition: all 0.3s;}
+.list_txt>p:nth-child(1){font-size: 20px; font-weight: 500;}
+.list_txt>p:nth-child(2){font-size: 13px; margin-top: 5px;}
+
+.con2_list>li:hover .list_txt{top: 20px; opacity: 1;}
+
+.line{width: 40px; border-top: 3px solid #3f51b5; margin: 50px auto;}
+
+.con3{width: 85%; margin: 50px auto; display: flex; justify-content: space-between;}
+.blog_list{display: flex; width: 70%; justify-content: space-between;}
+.blog_list>li{width: 32%;}
+.blog_list>li>a{display: block;}
+.blog_list>li>a img{width: 100%;}
+.blog_list>li>a p:nth-of-type(1){color: #999; font-size: 13px; line-height: 30px;}
+.blog_list>li>a p:nth-of-type(2){color: #666;}
+
+.con4{width: 85%; margin: 100px auto; display: flex; justify-content: space-between;}
+.form{width: 70%;}
+.form>div:nth-child(1){display: flex; flex-direction: column; flex-wrap: wrap; height: 150px; justify-content: space-between; align-content: space-between;}
+.form>div:nth-child(1) input{height: 31%; box-sizing: border-box; width: 49%; border: none; border-bottom: 1px solid #000;}
+.form>div:nth-child(1) textarea{height: 150px; box-sizing: border-box; width: 49%; border: none; border-bottom: 1px solid #000;}
+.form input::placeholder{color:#3f51b5;}
+.form textarea::placeholder{color: #3f51b5; text-transform: capitalize;}
+.form input:focus{outline: none;}
+.form textarea:focus{outline: none;}
+.form>div:nth-child(2){margin-top: 50px; text-align: right;}
+.form>div:nth-child(2) button{background-color: #3f51b5; color:#fff; padding: 10px 20px; text-transform: uppercase; font-size: 16px;}
+.con5{height: 400px;}
+.con5>iframe{width: 100%; height: 100%;}
+
+.footer{height: 80px; background-color: #3f51b5; color: #fff; display: flex; justify-content: center; align-items: center;}
+
+/*미디어쿼리*/
+@media all and (max-width:1024px){
+    .con1top{flex-direction: column; align-items: center; text-align: center;}
+    .contitle{margin-bottom: 50px;}
+    .con1top>p{border: none; padding-left: 0px;}
+}
+
+@media all and (max-width:1024px){
+    .con2top{flex-direction: column; align-items: center; text-align: center;}
+    .contitle{margin-bottom: 50px; text-align: center;}
+    .con2top>p{border: none; padding-left: 0px;}
+    .con2_list>li{width: 50%;}
+    /*쌤이 아닌 내가 추가를 해볼 것*/
+    .con3{flex-direction: column; align-items: center;}
+    .blog_list{width: 100%;}
+
+    .con4{flex-direction: column; align-items: center;}
+    .form{width: 100%;}
+}
+
+@media all and (max-width:767px){ 
+    /*max-width는 큰 수 먼저 작성*/
+    .menu{display: none;}
+    .m_btn{width: 35px; height: 35px; display: flex; flex-direction: column; justify-content: space-evenly; background: none;}
+    .m_btn>span{width: 100%; border-top: 3px solid #3f51b5;}
+
+    .m_menu{position: absolute; z-index: 5; top:80px; width: 100%; background-color: #3f51b5; color: #fff; left: 0; text-transform: uppercase;}
+    .m_menu>li>a{line-height: 50px; padding-left: 40px; border-bottom: 1px solid #2e3c86; display: block;}
+
+    .con1_list{flex-wrap: wrap;}
+    .con1_list>li{width: 100%; margin-bottom: 50px;}
+
+    .con2_list>li{width: 100%;}
+
+    .blog_list{flex-wrap: wrap;}
+    .blog_list>li{width: 100%; margin-bottom: 50px;}
+
+    .form>div:nth-child(1){height: 300px; flex-wrap: nowrap;}
+    .form>div:nth-child(1) input,.form>div:nth-child(1) textarea{width: 100%;}
+    .form>div:nth-child(1) input{height: 40px; margin-bottom: 10px;}
+}
+
+@media all and (min-width:768px){
+    /*min-width는 작은 수 먼저 작성*/
+    .mobile{display: none;}
+}
